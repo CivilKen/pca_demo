@@ -1,10 +1,19 @@
-# pca_demo
-Use both eigenvector and SVD to demo principle component analysis(PCA).
+# PCA Demo: Eigenfaces with Eigen-decomposition and SVD
 
-1. Part of the pictures are contained in Aberdenn folder. If you need all pictures, please download the  zip file "Aberdeen.zip". These data are provided by Prof. Ian Craw, Aberdeen University. There are 415  pictures in total.
+Principal component analysis on face images, implemented two ways so the results can be compared.
 
-2. Run "img2mat.ipnb" to transform images into matrix format, and downsize the images. My computer doesn't have enough ability to compute the orignial images. If the conditioned is allowed, the step of downsize can be ignored.
+## Data
 
-3. "PCA_eigen.ipnb" is used to do PCA with eigenvector.
+415 face images from Prof. Ian Craw, University of Aberdeen.
+Part of them are in the `Aberdeen/` folder, and the full set is in `Aberdeen.zip`.
 
-4. "PCA_eigenSVD.ipnb" is used to do PCA with SVD.
+## Steps
+
+1. **`img2mat.py`** turns the images into a matrix and downsizes them, so PCA runs on an ordinary laptop.
+   Skip the downsizing if your machine can handle full-size images.
+2. **`PCA_eigen.ipynb`** computes the principal components from the eigenvectors of the covariance matrix.
+3. **`PCA_SVD.ipynb`** computes them with singular value decomposition.
+
+## Requirements
+
+Python 3 with NumPy, matplotlib and Jupyter.
