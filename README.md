@@ -17,3 +17,7 @@ Part of them are in the `Aberdeen/` folder, and the full set is in `Aberdeen.zip
 ## Requirements
 
 Python 3 with NumPy, matplotlib and Jupyter.
+
+## Changelog
+
+See [CHANGELOG.md](CHANGELOG.md). Branch, commit and pull request rules are in [CONTRIBUTING.md](CONTRIBUTING.md).
